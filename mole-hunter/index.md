@@ -7,9 +7,11 @@ permalink: /mole-hunter/
 
 Keep an eye on your moles.
 
-- **Track all:** photograph each area of your body, mark the moles in each photo, and see them over time. A faint "ghost" of your last photo helps you line up the next one.
+**No subscription. No account. No AI diagnosis.** Every feature is included, and you never have to sign up for anything. Mole Hunter doesn't use AI to guess whether a mole is dangerous. It helps you keep a clear record of your skin, so you can spot changes and show them to your doctor.
+
+- **Track all:** photograph each area of your body and mark the moles in each photo. Comparing your photos over time makes it easier to notice new moles.
 - **Track one:** follow a single mole closely with close-up photos and notes.
-- **Private:** your photos and notes stay on your iPhone. There's no account to make, and nothing is sent to us.
+- **Private:** your photos and notes stay on your iPhone. Nothing is sent to us.
 
 **Mole Hunter is not a medical device.** It doesn't diagnose anything. If a mole changes, or you're worried about your skin, see a doctor.
 
