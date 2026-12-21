@@ -12,4 +12,4 @@ An iPhone app for keeping an eye on your moles: photograph each area of your ski
 
 ---
 
-Contact: [app-sbrc@outlook.com](mailto:app-sbrc@outlook.com)
+Contact: [apps-sbrc@outlook.com](mailto:apps-sbrc@outlook.com)
