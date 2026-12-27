@@ -5,7 +5,7 @@ permalink: /mole-hunter/privacy/
 
 # Mole Hunter privacy policy
 
-_Last updated: 19 December 2026_
+_Last updated: 27 December 2026_
 
 Mole Hunter is made by an independent developer ("we"). This policy explains what happens to your information when you use the Mole Hunter app for iPhone.
 
@@ -21,6 +21,8 @@ Mole Hunter is made by an independent developer ("we"). This policy explains wha
 - **Camera:** to take your photos.
 - **Photos (add only):** to save photos to your library when you ask.
 - **Motion sensors:** to help you hold the phone at the same angle as last time, and for small animations. This stays on your iPhone.
+- **Notifications:** to remind you on your monthly check day, if you turn reminders on. The reminders are scheduled on your iPhone itself; nothing is sent to us or anyone else.
+- **Calendar (add only):** to add your check day to your calendar, only when you ask. The app can't read your calendar or see your other events.
 
 ## Advertising
 
@@ -33,7 +35,7 @@ Mole Hunter shows ads provided by **Google AdMob**, which help keep the app free
 
 ## Deleting your information
 
-- **In the app:** Configuration → **Delete all data** deletes every photo, mole, mark and note from the app.
+- **In the app:** Settings → **Delete all data** deletes every photo, mole, mark and note from the app.
 - **Deleting the app** also deletes everything it stored.
 - Copies you've saved to your Photos library, and older iPhone backups, aren't affected; you can delete those yourself.
 
@@ -47,4 +49,4 @@ If this policy changes, the new version will be posted on this page with a new d
 
 ## Contact
 
-Questions about privacy: [app-sbrc@outlook.com](mailto:app-sbrc@outlook.com)
+Questions about privacy: [apps-sbrc@outlook.com](mailto:apps-sbrc@outlook.com)

@@ -5,7 +5,7 @@ permalink: /mole-hunter/support/
 
 # Mole Hunter support
 
-Need help, found a problem, or have an idea? Email [app-sbrc@outlook.com](mailto:app-sbrc@outlook.com).
+Need help, found a problem, or have an idea? Email [apps-sbrc@outlook.com](mailto:apps-sbrc@outlook.com).
 
 ## Questions
 
@@ -19,7 +19,7 @@ The camera shows a faint "ghost" of your last photo of that area. Use the slider
 Yes. For the first photo of an area (or of a mole you're tracking), tap the camera button to the left of the shutter to switch. Later photos of it use the same camera, so they line up.
 
 **How do I delete a photo, or everything?**
-On a tracked mole's page, the bin next to the photo's date deletes that photo. To delete all your data, go to Configuration → **Delete all data**.
+On a tracked mole's page, the bin next to the photo's date deletes that photo. To delete all your data, go to Settings → **Delete all data**.
 
 **Is Mole Hunter a medical device?**
 No. It helps you keep track of your moles, but it doesn't diagnose anything. If a mole changes in size, shape or colour, or you're worried, see a doctor.

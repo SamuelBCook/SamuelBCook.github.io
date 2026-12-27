@@ -17,4 +17,4 @@ Keep an eye on your moles.
 
 [Privacy policy](privacy/) · [Support](support/)
 
-Contact: [app-sbrc@outlook.com](mailto:app-sbrc@outlook.com)
+Contact: [apps-sbrc@outlook.com](mailto:apps-sbrc@outlook.com)
