@@ -1,13 +1,14 @@
 ---
-title: Mole Hunter privacy policy
-permalink: /mole-hunter/privacy/
+title: Mole Minder privacy policy
+permalink: /mole-minder/privacy/
+redirect_from: /mole-hunter/privacy/
 ---
 
-# Mole Hunter privacy policy
+# Mole Minder privacy policy
 
 _Last updated: 27 December 2026_
 
-Mole Hunter is made by an independent developer ("we"). This policy explains what happens to your information when you use the Mole Hunter app for iPhone.
+Mole Minder is made by an independent developer ("we"). This policy explains what happens to your information when you use the Mole Minder app for iPhone.
 
 ## Your photos and notes stay on your iPhone
 
@@ -26,7 +27,7 @@ Mole Hunter is made by an independent developer ("we"). This policy explains wha
 
 ## Advertising
 
-Mole Hunter shows ads provided by **Google AdMob**, which help keep the app free.
+Mole Minder shows ads provided by **Google AdMob**, which help keep the app free.
 
 - **What Google may collect:** to show and measure ads, Google's advertising software may collect information such as your device's advertising identifier (only if you allow tracking), IP address and approximate location, information about your device, and how you interact with ads. Google uses this as described in [Google's privacy policy](https://policies.google.com/privacy) and [how Google uses information from apps that use its services](https://policies.google.com/technologies/partner-sites).
 - **Your choice about tracking:** iPhone asks whether to allow the app to track you. If you choose **Ask App Not to Track**, you'll see ads that aren't personalised to you. You can change this at any time in **Settings → Privacy & Security → Tracking**.
@@ -41,7 +42,7 @@ Mole Hunter shows ads provided by **Google AdMob**, which help keep the app free
 
 ## Children
 
-Mole Hunter isn't aimed at children under 13, and we don't knowingly collect information from them.
+Mole Minder isn't aimed at children under 13, and we don't knowingly collect information from them.
 
 ## Changes to this policy
 

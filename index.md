@@ -4,11 +4,11 @@ title: Projects
 
 # Projects
 
-## [Mole Hunter](mole-hunter/)
+## [Mole Minder](mole-minder/)
 
 An iPhone app for photographing your moles over time, so you can see changes and notice new ones. No subscription, no account, no AI diagnosis, and your photos never leave your phone.
 
-[About Mole Hunter](mole-hunter/) · [Privacy policy](mole-hunter/privacy/) · [Support](mole-hunter/support/)
+[About Mole Minder](mole-minder/) · [Privacy policy](mole-minder/privacy/) · [Support](mole-minder/support/)
 
 ---
 
